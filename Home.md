@@ -163,13 +163,3 @@ $ cd marija
     - `Marija` project is fully conformant with Golang style
     - if you happen to observe offending code, please feel free to send a pull request
 
-## Creators
-
-**Remco Verhoef**
-- <https://twitter.com/remco_verhoef>
-- <https://twitter.com/dutchcoders>
-
-**Kevin Hoogerwerf**
-- <https://keybase.io/kevinh>
-
-
