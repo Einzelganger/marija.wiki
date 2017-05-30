@@ -1,12 +1,10 @@
 ## Configuration
-Go to the Marija installation directory and copy the sample configuration file.
-``` 
-cd go/src/github.com/dutchcoders/marija/
-cp config.toml.sample config.toml 
+The configuration file defines data sources and logging paths.
+
 ```
-If Elasticsearch is not installed, comment it out to prevent errors.
-```
+# $GOPATH/src/github.com/dutchcoders/marija/
 #[datasource]
+
 #[datasource.elasticsearch]
 #type="elasticsearch"
 #url="http://127.0.0.1:9200/demo_index"
@@ -27,3 +25,7 @@ type="blockchain"
 output = "stdout"
 level = "debug"
 ```
+
+Each datasource needs at least a type field.
+The current valid sources are: 
+
