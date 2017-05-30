@@ -26,6 +26,9 @@ output = "stdout"
 level = "debug"
 ```
 
-Each datasource needs at least a type field.
-The current valid sources are: 
+The current valid datasources are: ```datasource.elasticsearch```, ```datasource.blockchain``` and ```datasource.twitter```. At a minimum, each datasource needs a ```type``` field.
+* An Elasticsearch resource also needs a URL defined, the username and password may remain empty.  
+* For Twitter, a ```consumer_key``` and ```consumer_secret``` are needed and for posting a message an [OAuth token and secret](https://dev.twitter.com/oauth/overview/application-owner-access-tokens)
+* For tracing Bitcoin transactions, defining the type  
+
 
