@@ -1,5 +1,5 @@
 # Menu
-- [Home](../Home)
+- [Home](Home)
 - [Demo][demo]
 - [Configuration][configuration]
 - [Datasources][datasources]
