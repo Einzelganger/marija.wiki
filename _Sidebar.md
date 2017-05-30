@@ -1,8 +1,8 @@
 # Menu
 - [Home](Home)
-- [Demo][demo]
-- [Configuration][configuration]
-- [Datasources][datasources]
+- [Demo][Demo]
+- [Configuration][Configuration]
+- [Datasources][Datasources]
 - [Monitoring][monitoring]
 - [Contribution Guide][contribution]
 - [About][about]
