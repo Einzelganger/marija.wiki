@@ -1,5 +1,38 @@
 ## Configuration
-The configuration file defines data sources and logging paths.
+The configuration file defines data sources and logging paths. Current valid datasources are: ```datasource.elasticsearch```, ```datasource.blockchain``` and ```datasource.twitter```. At a minimum, each datasource needs a ```type``` field.
+
+#### Elasticsearch
+An Elasticsearch resource needs the type and URL assigned, the username and password may remain empty.  
+
+```
+[datasource.elasticsearch]
+type="elasticsearch"
+url="http://127.0.0.1:9200/demo_index"
+username="John"
+password="TotallySecret"
+```
+
+#### Twitter
+To find links between Twitter users, a ```consumer_key``` and ```consumer_secret``` are necessary. To post a message on Twitter an [OAuth token and secret](https://dev.twitter.com/oauth/overview/application-owner-access-tokens) are mandatory.
+
+```
+[datasource.twitter]
+type="twitter"
+consumer_key=""
+consumer_secret=""
+token=""
+token_secret=""
+```
+
+#### Bitcoin
+To trace Bitcoin wallet transactions, defining the type is sufficient.
+
+```
+[datasource.blockchain]
+type="blockchain"
+```
+
+Bringing it all together:
 
 ```
 # $GOPATH/src/github.com/dutchcoders/marija/
@@ -25,10 +58,4 @@ type="blockchain"
 output = "stdout"
 level = "debug"
 ```
-
-The current valid datasources are: ```datasource.elasticsearch```, ```datasource.blockchain``` and ```datasource.twitter```. At a minimum, each datasource needs a ```type``` field.
-* An Elasticsearch resource also needs a URL defined, the username and password may remain empty.  
-* For Twitter, a ```consumer_key``` and ```consumer_secret``` are needed and for posting a message an [OAuth token and secret](https://dev.twitter.com/oauth/overview/application-owner-access-tokens)
-* For tracing Bitcoin transactions, defining the type  
-
 
