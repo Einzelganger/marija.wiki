@@ -1,6 +1,6 @@
 ## Creators
 
-This project has been created for you to enjoy. Find us here.
+This project has been created for you to enjoy. If you have any comments, tips or thank us, you can find us here.
 
 **Remco Verhoef**
 - <https://twitter.com/remco_verhoef>
