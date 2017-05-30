@@ -1,6 +1,6 @@
 ## Contribute
 
-Contributions are welcome.
+Contributions are welcome, so we've added a guide for you.
 
 ### Setup your Marija Github Repository
 
