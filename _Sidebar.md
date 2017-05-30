@@ -1,6 +1,6 @@
 # Menu
 - [Home](Home)
-- [Demo][Demo]
+- [Demo](Demo)
 - [Configuration][Configuration]
 - [Datasources][Datasources]
 - [Monitoring][monitoring]
