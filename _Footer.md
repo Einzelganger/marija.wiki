@@ -1,2 +1,1 @@
-Code and documentation copyright 2016 Remco Verhoef.
-Code released under the Apache license.
+Marija code and documentation released under the Apache license.
