@@ -1,1 +1,1 @@
-Marija code and documentation released under the Apache license.
+Marija code and documentation released under the Apache license by Remco Verhoef.
