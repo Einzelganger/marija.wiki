@@ -1,9 +1,16 @@
 # Menu
-- [Home][Home.md]
-- [Demo][Demo.md]
-- [Configuration][Configuration.md]
-- [Datasources][Datasources.md]
-- [Monitoring][Monitoring.md]
-- [Contribution Guide][Contribution_Guide.md]
-- [About][About.md]
+- [Home][home]
+- [Demo][demo]
+- [Configuration][configuration]
+- [Datasources][datasources]
+- [Monitoring][monitoring]
+- [Contribution Guide][contribution]
+- [About][about]
 
+[home]: Home.md
+[demo]: Demo.md
+[configuration]: Configuration.md
+[datasources]: Datasources.md
+[monitoring]: Monitoring.md
+[contribution]: Contribution_Guide.md
+[about]: About.md
