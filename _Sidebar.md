@@ -5,6 +5,6 @@
 - [Demo](Demo)
 - [Configuration](Configuration)
 - [Datasources](Datasources)
-- [Monitoring](Monitoring)
+- [Logging](Logging)
 - [Contribution Guide](Contribution_Guide)
 - [About](About)
