@@ -27,7 +27,7 @@ First, add your datasources to config.toml. To be able to use Elasticsearch as a
 When finished, run the application by simply invoking ```marija```.
 Optionally specify the configuration file with the parameter ```--config config.toml```. Open http://127.0.0.1:8080 in your browser to view the application.
 		
-## Usage
+## Enabling datasources
  Take the following steps in the configuration window in the application:
 
 * enable the datasources by clicking on the eye icon next to the source.
