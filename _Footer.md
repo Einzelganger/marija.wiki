@@ -1,1 +1,1 @@
-Marija code and documentation released under the Apache license by Remco Verhoef.
+The Marija code and documentation are copyrighted by Dutchcoders. The source code is released under the Apache license.
