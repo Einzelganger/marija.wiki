@@ -12,12 +12,12 @@ Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. P
 
 ![](https://github.com/dutchcoders/marija-screenshots/blob/master/Screen%20Shot%202016-11-17%20at%2009.46.31.png?raw=true)
 
+## Demo
+Try our demo with Elasticsearch, Twitter and Bitcoin datasources [here](DEMO.md).
+
 ## Installation
 Instructions are provided for installation with Docker, macOS (Homebrew) and from source. 
 For an installation from source, Golang must be installed.
-
-## Demo
-Try our demo with Elasticsearch, Twitter and Bitcoin datasources [here](DEMO.md).
 
 ## Configuration
 Configuration is easy, just modify the TOML file and change the data sources as you see fit.
