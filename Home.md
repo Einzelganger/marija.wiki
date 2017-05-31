@@ -2,9 +2,7 @@
 
 # Marija 
 
-Marija is a data exploration and visualisation tool for (un)structured data. Many [datasources](Datasources.md) will be possible in the future, but currently [Elasticsearch](https://www.elastic.co/), Twitter and Bitcoin are supported. With Marija you'll be able to see relations between data of different datasources without modifying your data or index.
-
-Currently, Marija is being used to identify related spamruns, but it can be used for all kinds of different data sets.
+Marija is a data exploration and visualisation tool for (un)structured data. Many [datasources](Datasources.md) will be possible in the future, but currently [Elasticsearch](https://www.elastic.co/), Twitter and Bitcoin are supported. With Marija you'll be able to see relations between data of different datasources without modifying your data or index. This works by creating a node for each datapoint and connecting related nodes to each other, creating a mesh structure. Each node can be clicked to view more detailed information and if spatial information is available, a histogram can be created for that node. Currently, Marija is being used to identify relations between spam campaigns, but it can be used for all kinds of different data sets.
 
 Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. Please report bugs in the issue tracker.
 
