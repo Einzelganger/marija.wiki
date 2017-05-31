@@ -1,1 +1,1 @@
-The core of Marija is written in the [G](https://golang.org) programming language. The front-end is build with the [React](https://facebook.github.io/react/) JavaScript library.
+The core of Marija is written in the [Go](https://golang.org) programming language. The front-end is build with the [React](https://facebook.github.io/react/) JavaScript library.
