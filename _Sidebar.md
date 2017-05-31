@@ -1,10 +1,10 @@
 # Menu
 - [Home](Home)
-- [Installation](Installation)
-- [Marija Components](Marija_Components)
 - [Demo](Demo)
+- [Installation](Installation)
 - [Configuration](Configuration)
 - [Datasources](Datasources)
+- [Marija components](Marija_Components)
 - [Logging](Logging)
 - [Contribution Guide](Contribution_Guide)
 - [About](About)
