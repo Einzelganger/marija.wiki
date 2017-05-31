@@ -1,1 +1,1 @@
-Description of the innards of Marija. (handy for devs)
+Marija is written in Golang. The front-end is build with the [React](https://facebook.github.io/react/) library.
