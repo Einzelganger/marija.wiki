@@ -1,10 +1,11 @@
 Who doesn't like multiple options? Pick one of the sources below to use in Marija.
 
 ## Elasticsearch
-An open-source, easy to use, scalable, standalon search engine available as a free download from the [Elastic.co website](https://www.elastic.co/downloads/elasticsearch). It provides many search options, allowing for detailed queries and very specific output like in histograms and maps.
+An open-source, easy to use, scalable, standalone search engine available as a free download from the [Elastic.co website](https://www.elastic.co/downloads/elasticsearch). It provides many search options, allowing for detailed queries and beautiful diagrams like histograms and maps.
 
 ## Twitter
-With Twitter as a datasource it is possible to find links between Twitter messages and users.
+With Twitter as a data source it is possible to find links between Twitter messages and connections between users.
+Enable the twitter data source in the [configuration file](Configuration) file and start searching for usernames or hashtags.
 
 ## Bitcoin
-It is possible to trace Bitcoin transactions, given a Bitcoin address.
+It is possible to trace Bitcoin transactions with the [Blockchain](https://blockchain.info) plug-in. A valid Bitcoin address is needed. Just enable the blockchain data source in the [configuration file](Configuration) (enabled by default) and type the Bitcoin address.
