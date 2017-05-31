@@ -9,3 +9,13 @@ Define the Twitter data source in the [configuration file](Configuration), enabl
 
 ## Bitcoin
 It is possible to trace Bitcoin transactions with the [Blockchain](https://blockchain.info) plug-in. A valid Bitcoin address is needed. Just define the Blockchain data source in the [configuration file](Configuration) (defined by default), enable blockchain in the configuration box in the browser and paste the Bitcoin address of interest in the search field.
+
+The available fields are:
+- id
+- value
+- relayed_by
+- date
+- address_tag
+- address_tag_link
+- input
+- output

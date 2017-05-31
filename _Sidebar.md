@@ -4,7 +4,6 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Datasources](Datasources)
-- [Marija components](Marija_Components)
 - [Logging](Logging)
 - [Contribution Guide](Contribution_Guide)
 - [About](About)

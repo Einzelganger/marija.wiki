@@ -1,6 +1,5 @@
 ## Contribute
-
-Contributions are welcome, so we've added a guide for you.
+You can help out the project by means of expanding the documentation or using programming skills. The core of Marija is written in the [Go](https://golang.org) programming language. The front-end is build with the [React](https://facebook.github.io/react/) JavaScript library. 
 
 ### Setup your Marija Github Repository
 
