@@ -5,7 +5,7 @@ An open-source, easy to use, scalable, standalone search engine available as a f
 
 ## Twitter
 With Twitter as a data source it is possible to find links between Twitter messages and connections between users.
-Enable the twitter data source in the [configuration file](Configuration) file and start searching for usernames or hashtags.
+Enable the twitter data source in the [configuration file](Configuration) file and start searching for user names or hashtags.
 
 ## Bitcoin
 It is possible to trace Bitcoin transactions with the [Blockchain](https://blockchain.info) plug-in. A valid Bitcoin address is needed. Just enable the blockchain data source in the [configuration file](Configuration) (enabled by default) and type the Bitcoin address.
