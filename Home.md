@@ -1,6 +1,4 @@
-![](https://github.com/dutchcoders/marija-screenshots/blob/master/marija.png?raw=true)
-
-# Marija 
+<h1 align="center"><img align="middle" src="https://github.com/dutchcoders/marija-screenshots/blob/master/marija.png?raw=true">Marija</h1>
 
 Marija is a data exploration and visualisation tool for (un)structured data. Many [datasources](Datasources.md) will be possible in the future, but currently [Elasticsearch](https://www.elastic.co/), Twitter and Bitcoin are supported. With Marija you'll be able to see relations between data of different datasources without modifying your data or index.
 
