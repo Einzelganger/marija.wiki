@@ -1,1 +1,1 @@
-The Marija is copyrighted by Dutchcoders. The source code and documentation is released under the Apache license.
+Marija software and the logo copyrighted by Dutchcoders. The source code and documentation is released under the Apache license.
