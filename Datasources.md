@@ -8,4 +8,4 @@ With Twitter as a data source it is possible to find links between Twitter messa
 Enable the Twitter data source in the [configuration file](Configuration) file and start searching for user names or hashtags.
 
 ## Bitcoin
-It is possible to trace Bitcoin transactions with the [Blockchain](https://blockchain.info) plug-in. A valid Bitcoin address is needed. Just enable the Blockchain data source in the [configuration file](Configuration) (enabled by default) and type the Bitcoin address.
+It is possible to trace Bitcoin transactions with the [Blockchain](https://blockchain.info) plug-in. A valid Bitcoin address is needed. Just enable the Blockchain data source in the [configuration file](Configuration) (enabled by default) and paste the Bitcoin address of interest in the search field.
