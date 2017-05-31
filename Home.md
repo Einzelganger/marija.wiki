@@ -12,31 +12,9 @@ Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. P
 
 ![](https://github.com/dutchcoders/marija-screenshots/blob/master/Screen%20Shot%202016-11-17%20at%2009.46.31.png?raw=true)
 
-## Install
-
-### Using Docker
-
-```
-$ docker pull marija/marija
-$ docker run -d -p 8080:8080 --name marija marija/marija
-```
-
-### Installation from source
-Marija depends on Golang version 1.7 or higher. If you do not have a working Golang environment setup or are using an older version, please follow [Golang Installation Guide](https://golang.org/doc/install).
-Elasticsearch is also 
-
-Installing Marija is easy.
-
-```
-$ go get github.com/dutchcoders/marija
-```
-
-### Installation using Homebrew (macOS)
-
-```
-$ brew tap dutchcoders/homebrew-marija
-$ brew install marija
-```
+## Installation
+Instructions are provided for installation with Docker, macOS (Homebrew) and from source. 
+For an installation from source, Golang must be installed.
 
 ### Running Marija
 First, add your datasources to config.toml. To be able to use Elasticsearch as a datasource it should be installed, but Bitcoin and Twitter searches work out of the box. 
