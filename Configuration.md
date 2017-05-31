@@ -32,6 +32,17 @@ To trace Bitcoin wallet transactions, defining the type is sufficient.
 type="blockchain"
 ```
 
+#### Logging
+You might want to view logs at some point in time. This can be defined in the logging section.
+The options for ```output``` are the terminal (stdout), __TODO: other-options__.
+Valid loglevels are debug,  __TODO: other-options__.
+
+```
+[[logging]]
+output = "stdout"
+level = "debug"
+```
+
 Bringing it all together:
 
 ```
