@@ -1,5 +1,6 @@
 # Menu
 - [Home](Home)
+- [Installation](Installation)
 - [Marija Components](Marija_Components)
 - [Demo](Demo)
 - [Configuration](Configuration)
