@@ -16,58 +16,12 @@ Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. P
 Instructions are provided for installation with Docker, macOS (Homebrew) and from source. 
 For an installation from source, Golang must be installed.
 
-### Running Marija
-First, add your datasources to config.toml. To be able to use Elasticsearch as a datasource it should be installed, but Bitcoin and Twitter searches work out of the box. 
-When finished, run the application by simply invoking ```marija```.
-Optionally specify the configuration file with the parameter ```--config config.toml```. Open http://127.0.0.1:8080 in your browser to view the application.
-		
-## Usage
- Take the following steps in the configuration window in the application:
-
-* enable the datasources by clicking on the eye icon next to the source.
-* click the refresh icon of the FIELDS section to display the list of available fields for that datasource
-* add the fields you want to use as nodes in the overview
-* additionally you can add the date field you want to use for the histogram
-* and add some normalizations (eg removing part of the identifier) using regular expressions
-
-You're all set up now, just type your queries and start exploring your data in the mesh. 
-
-For detailed information, the nodes in the mesh can be selected, which adds them to the Node window on the righthand side of the screen. When selecting one or more nodes, the table view below can be opened. The data itself is displayed here, and columns can be added to the view. 
-
 ## Demo
 Try our demo with Elasticsearch, Twitter and Bitcoin datasources [here](DEMO.md).
 
-
 ## Configuration
-Go to the Marija installation directory and copy the sample configuration file.
-``` 
-cd go/src/github.com/dutchcoders/marija/
-cp config.toml.sample config.toml 
-```
-If Elasticsearch is not installed, comment it out to prevent errors.
-```
-#[datasource]
-#[datasource.elasticsearch]
-#type="elasticsearch"
-#url="http://127.0.0.1:9200/demo_index"',
-#username=
-#password=
-
-[datasource.twitter]
-type="twitter"
-consumer_key=""
-consumer_secret=""
-token=""
-token_secret=""
-
-[datasource.blockchain]
-type="blockchain"
-
-[[logging]]
-output = "stdout"
-level = "debug"
-```
-More on configuring datasources [here](CONFIGURATION.md).
+Configuration is easy, just modify the TOML file and change the data sources as you see fit.
+View the [configuration](CONFIGURATION) and [datasources](Datasources) topics for the details.
 
 ## Features
 
