@@ -8,7 +8,7 @@ Currently, Marija is being used to identify related spamruns, but it can be used
 
 Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. Please report bugs in the issue tracker.
 
-# Screenshot
+### Screenshot
 
 ![](https://github.com/dutchcoders/marija-screenshots/blob/master/Screen%20Shot%202016-11-17%20at%2009.46.31.png?raw=true)
 
