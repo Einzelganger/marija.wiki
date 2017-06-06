@@ -1,5 +1,5 @@
 ## Configuration
-The configuration file defines data sources and logging paths. Current valid datasources are: ```datasource.elasticsearch```, ```datasource.blockchain``` and ```datasource.twitter```. At a minimum, each datasource needs a ```type``` field.
+The configuration file defines data sources and logging paths. Current valid data sources are: ```datasource.elasticsearch```, ```datasource.blockchain``` and ```datasource.twitter```. At a minimum, each datasource needs a ```type``` field.
 
 #### Elasticsearch
 An Elasticsearch resource needs the type and URL assigned, the username and password may remain empty.  
