@@ -26,7 +26,7 @@ Example fields:
 
 ### Blockchain
  
-Enable the data source blockchain to search Bitcoin addresses, then click on refresh to retrieve the fields. After enabling the fields, a search for bitcoin addresses (17TaZ6qkf7ot9nkFLZPV9kjbWByPfjm9c4, 1ABwEbyQ67U2PqbWJCyhL4LZYF3agxVGDe) can be conducted to see how transactions relate. 
+Enable the data source blockchain to search Bitcoin addresses, then click on refresh to retrieve the fields. After enabling the fields, a search for Bitcoin addresses (for example 17TaZ6qkf7ot9nkFLZPV9kjbWByPfjm9c4, 1ABwEbyQ67U2PqbWJCyhL4LZYF3agxVGDe) can be conducted to see how transactions relate. 
 Example fields:
 
 - input_tag
