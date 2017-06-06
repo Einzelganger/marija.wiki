@@ -1,4 +1,4 @@
-Who doesn't like multiple options? Pick one of the sources below to use in Marija.
+Who doesn't like multiple options? Pick one of the sources below for Marija.
 
 ## Elasticsearch
 An open-source, easy to use, scalable, standalone search engine available as a free download from the [Elastic.co website](https://www.elastic.co/downloads/elasticsearch). It provides many search options, allowing for detailed queries and beautiful diagrams like histograms and maps. It can also be integrated with several other programs, like Logstash. Marija can visualize it's complex data and uses the same search syntax. An example Elasticsearch data source definition is added to the [configuration file](Configuration). Feed it your data, enable it in the configuration window in the browser  and feel the magic.
