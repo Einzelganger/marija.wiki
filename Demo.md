@@ -4,7 +4,14 @@ There is an online demo available at [http://demo.marija.io/](http://demo.marija
 
 ### Enron (Elasticsearch)
 
-Enable the data source **enron** by clicking on the eye icon in the configuration window. Next click on the refresh icon to retrieve the fields. Now you can add fields like  **to**, **recipients**, **bcc**, **cc** and **sender** and search for keywords in the search bar on top.
+Enable the data source **enron** by clicking on the eye icon in the configuration window. Next click on the refresh icon to retrieve the fields. Now you can add fields and search for keywords in the search bar on top.
+Example fields:
+
+- to 
+- recipients
+- bcc
+- cc
+- sender
 
 ### Twitter
 
