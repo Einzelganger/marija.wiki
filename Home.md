@@ -32,7 +32,7 @@ View the [configuration](CONFIGURATION) and [data sources](Datasources) topics f
 * navigate through selected data using the table view
 
 
-> Currently only one single workspace is supported. The workspace is being stored in the local storage of your browser. Next versions will support loading and saving multiple workspaces.
+> **Note**: Currently only one single workspace is supported. The workspace is being stored in the local storage of your browser. Next versions will support loading and saving multiple workspaces.
 
 ## Todo
 
