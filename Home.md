@@ -4,7 +4,7 @@ Marija is a data exploration and visualization tool for (un)structured data. Man
 
 Disclaimer: Marija is still in an alpha stage, expect (many) bugs and changes. Please report bugs in the issue tracker.
 
-### Preview
+<h3 align="center">Preview</h3>
 
 ![](https://github.com/dutchcoders/marija-screenshots/blob/master/Screen%20Shot%202016-11-17%20at%2009.46.31.png?raw=true)
 
