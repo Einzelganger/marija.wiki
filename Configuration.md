@@ -34,8 +34,9 @@ type="blockchain"
 
 #### Logging
 You might want to view logs at some point in time. This can be defined in the logging section.
-The options for ```output``` are the terminal (stdout), __TODO: other-options__.
-Valid loglevels are debug,  __TODO: other-options__.
+The options for ```output``` are logging to the terminal (```stdout``` or ```stderr```), and logging to ```file```.
+Valid loglevels are "debug", "info", "notice", "warning","err", "crit".
+
 
 ```
 [[logging]]

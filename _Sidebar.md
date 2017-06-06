@@ -4,6 +4,5 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Datasources](Datasources)
-- [Logging](Logging)
 - [Contribution Guide](Contribution_Guide)
 - [About](About)
